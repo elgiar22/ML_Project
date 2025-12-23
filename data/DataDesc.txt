@@ -1,0 +1,70 @@
+Dataset Description
+
+This dataset represents housing information from California districts and is commonly used for regression and price prediction tasks.
+
+🔢 General Information
+
+The dataset contains 20,640 observations (rows).
+
+It has 10 variables (columns) describing geographic, demographic, and housing characteristics.
+
+Each row represents data for a specific housing district.
+
+_Features Description
+Numerical Features:
+
+longitude: Geographic longitude of the district.
+
+latitude: Geographic latitude of the district.
+
+housing_median_age: Median age of houses in the district.
+
+total_rooms: Total number of rooms in all houses in the district.
+
+total_bedrooms: Total number of bedrooms in all houses (contains some missing values).
+
+population: Total population in the district.
+
+households: Number of households in the district.
+
+median_income: Median income of households in the district.
+
+_Target Variable:
+
+median_house_value: Median house price in the district (this is the variable to be predicted).
+
+Categorical Feature:
+
+ocean_proximity: Indicates the district’s proximity to the ocean (e.g., near ocean, inland).
+
+_Data Quality
+
+Most columns have complete data.
+
+Only the total_bedrooms column contains missing values.
+
+Data types are appropriate:
+
+Numerical columns are stored as float
+
+Categorical column is stored as object
+
+_ Purpose of the Dataset
+
+Used to predict house prices based on location, population, income, and housing characteristics.
+
+Suitable for:
+
+Regression models
+
+Data preprocessing and feature engineering
+
+Machine learning experiments
+
+Summary
+
+Clean and structured dataset
+
+Mix of numerical and categorical data
+
+Ideal for supervised learning tasks, especially house price prediction
